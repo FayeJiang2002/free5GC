@@ -13,7 +13,7 @@ gtpu:
   # The IP list of the N3/N9 interfaces on this UPF
   # If there are multiple connection, set addr to 0.0.0.0 or list all the addresses
   ifList:
-    - addr: 127.0.0.8
+    - addr: 192.168.1.13
       type: N3
       # name: upf.5gc.nctu.me
       # ifname: gtpif
@@ -23,6 +23,8 @@ dnnList:
   - dnn: internet # Data Network Name
     cidr: 10.60.0.0/24 # Classless Inter-Domain Routing for assigned IPv4 pool of UE
     # natifname: eth0
+  - dnn: oai
+    cidr: 10.61.0.0/16
 
 logger: # log output setting
   enable: true # true or false
